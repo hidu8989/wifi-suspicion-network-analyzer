@@ -4,6 +4,9 @@
 An analytical blueprint and user interface prototype designed for an advanced Android application that maps local wireless environments, audits network security postures, and flags rogue or suspicious access points. This system focuses on identifying severe wireless vulnerabilities—such as Evil Twin attacks, rogue packet sniffing, and insecure configurations—before a user connects.
 
 ---
+## 📊 Project Status: 📐 Conceptual Architecture & Ongoing Development
+> **Note:** This repository currently holds the complete structural logic, step-by-step heuristic scanning flows, and system architecture blueprints for the application. The Android (Kotlin/Java) hardware integration scripts for broadcast packet capturing are actively under development in a local testing environment and will be pushed upon validation.
+---
 
 ## 🎯 Why I Built This (The Mission)
 
